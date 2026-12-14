@@ -1,0 +1,6 @@
+{
+  "name": "PROJECT ABYSS",
+  "description": "現代型潜水艦の艦長として海洋を探索し、ソナー探知・静粛航行・魚雷およびミサイル戦・艦内探索・乗組員報告・故障修理を指揮する本格3D潜水艦シミュレーションゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
